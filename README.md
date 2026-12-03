@@ -55,11 +55,11 @@ You can find a full suite [here at Github](https://github.com/RayZh-hs?tab=repos
 ## Recent GitHub activity
 
 <!-- ACTIVITY:START -->
+- `2026-12-03` · ⭐ Starred [sii-nex/Nex-N3-266B-Base](https://github.com/sii-nex/Nex-N3-266B-Base)
+- `2026-12-02` · 🔨 Pushed to [RayZh-hs/norb.space](https://github.com/RayZh-hs/norb.space/commit/bb1bd81cb989f5620f8276f109c85a1e564e4610)
+- `2026-12-02` · 🔨 Pushed to [RayZh-hs/norb.space](https://github.com/RayZh-hs/norb.space/commit/59e14c1d0bdbf7a6328f141952848f8f2822da03)
 - `2026-12-02` · 🔀 Opened pull request [TheUnknownThing/PCL-ME#36](https://github.com/TheUnknownThing/PCL-ME/pull/36)
-- `2026-11-30` · 🔨 Pushed to [RayZh-hs/norb.space](https://github.com/RayZh-hs/norb.space/commit/6195237c839705e8c419bdb85d3f58bb5320d454)
-- `2026-11-27` · 🔨 Pushed to [RayZh-hs/norb.space](https://github.com/RayZh-hs/norb.space/commit/feef5147161d7d06a3c883d95f44e47333dadd23)
-- `2026-11-27` · 🔨 Pushed to [RayZh-hs/norb.space](https://github.com/RayZh-hs/norb.space/commit/431db14026e02d794b77439e09020eef31870508)
-- `2026-11-27` · 🔨 Pushed to [RayZh-hs/norb.space](https://github.com/RayZh-hs/norb.space/commit/36579ea81b79148b4e4de5b6eca2d9ef2794ae09)
+- `2026-12-02` · 🌱 Created branch [feat/single-instance-mode](https://github.com/TheUnknownThing/PCL-ME/tree/feat%2Fsingle-instance-mode) in [TheUnknownThing/PCL-ME](https://github.com/TheUnknownThing/PCL-ME)
 <!-- ACTIVITY:END -->
 
 <sub>Public activity · <a href="https://github.com/RayZh-hs?tab=overview">View more on GitHub →</a></sub>
